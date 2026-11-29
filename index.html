@@ -215,6 +215,130 @@
 }
 #studentApp .studentpage a { color: #8fc7ff; }
 
+
+
+/* ===== STUDENT DASHBOARD LIGHT-MODE CONTRAST FIX V7 =====
+   V6 used fixed light text on dark dashboard panels. These overrides switch
+   the logged-in student workspace to dark text on light surfaces whenever
+   the site theme is light. The welcome banner and stat tiles remain dark
+   intentionally, with their own white/gold text. The public landing/auth,
+   collector and admin areas are not affected. */
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) {
+  background: #f7f9fc !important;
+  color: #172b4d !important;
+  border-color: #dce5ee !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .panel,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .card,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .social-section,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .record-card,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .profile-stat,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .profile-gallery-empty,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-subject-card,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-browser-item,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .bank-question,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .import-panel,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .social-result {
+  background: #ffffff !important;
+  color: #172b4d !important;
+  border-color: #dce5ee !important;
+  box-shadow: 0 3px 12px #102a4309 !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) h1,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) h2,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) h3,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) h4,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .card h3,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .panel h3 {
+  color: #102a43 !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) p,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) li,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) td,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) th,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) label,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .record-field,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .bank-option,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .profile-gallery-tile,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-subject-card strong,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-browser-item strong {
+  color: #172b4d !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .muted,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .small.muted,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) small,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .record-empty,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .record-field b,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-subject-card span,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .topic-browser-item small {
+  color: #62748a !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) input,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) select,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) textarea {
+  background: #ffffff !important;
+  color: #172b4d !important;
+  border-color: #cbd6e2 !important;
+  color-scheme: light;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) input::placeholder,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) textarea::placeholder {
+  color: #718096 !important;
+  opacity: 1;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .secondary,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .student-subnav button,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .tabs button {
+  background: #e8eef5 !important;
+  color: #172b4d !important;
+  border: 1px solid #dce5ee !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .student-quick-link {
+  background: #ffffff !important;
+  color: #172b4d !important;
+  border-color: #dce5ee !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .student-quick-link b,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .student-gold {
+  color: #9a6a12 !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .notice {
+  background: #fff7e6 !important;
+  color: #704900 !important;
+  border-color: #f1d59b !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) a {
+  color: #075ea8 !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .table th {
+  background: #f0f4f8 !important;
+  color: #102a43 !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .table td {
+  color: #172b4d !important;
+  border-color: #dce5ee !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .record-field,
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .bank-option {
+  background: #f4f7fb !important;
+}
+:root[data-theme="light"] #studentApp .studentpage:not(.friends-screen) .bar {
+  background: #e7edf4 !important;
+}
+/* Preserve the intentionally dark welcome banner and four stat tiles. */
+:root[data-theme="light"] #studentApp .student-welcome,
+:root[data-theme="light"] #studentApp .student-stat {
+  color: #ffffff !important;
+}
+:root[data-theme="light"] #studentApp .student-welcome h1,
+:root[data-theme="light"] #studentApp .student-stat .metric {
+  color: #f1d58b !important;
+}
+:root[data-theme="light"] #studentApp .student-welcome p,
+:root[data-theme="light"] #studentApp .student-stat .small {
+  color: #dce5f2 !important;
+}
+
 </style></head><body>
 <header class="top"><div class="brand">KG JAMB STUDY<small>Learn smarter. Practise better. Achieve more.</small></div><div class="row"><span id="who" class="small"></span><button id="themeToggle" class="theme-toggle" type="button" onclick="toggleSiteTheme()" aria-label="Switch to light theme">☀️ Light mode</button><button id="topOut" class="secondary hidden" onclick="signOut()">Sign out</button></div></header>
 <main class="wrap">
